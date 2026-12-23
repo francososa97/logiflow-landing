@@ -1,5 +1,6 @@
 // Preguntas que desactivan objeciones. Solo afirmaciones verificables contra el producto y el plan comercial.
-// TODO(Franco): confirmar compromiso de soporte (tiempos de respuesta), backups y facturación antes de prometerlos acá.
+// Soporte confirmado por Franco el 2026-12-23 (horario, canal único y tiempos por gravedad).
+// TODO(Franco): confirmar backups y facturación antes de prometerlos acá.
 export const faqs = [
   {
     q: '¿Mis choferes tienen que instalar una app?',
@@ -30,7 +31,7 @@ export const faqs = [
     a: 'Elegís el plan que se ajuste a tu flota o no seguís. No hay compromiso de permanencia.',
   },
   {
-    q: '¿Con quién hablo si tengo un problema?',
-    a: 'Con el equipo que desarrolla LogiFlow, directo por WhatsApp.',
+    q: '¿Con quién hablo si tengo un problema y en cuánto me responden?',
+    a: 'Con el equipo que desarrolla LogiFlow, por email, de lunes a viernes de 9 a 18 hs (hora de Argentina). Si el sistema está caído o un chofer no puede operar, respondemos en 2 horas hábiles. Un error que no frena la operación, en 1 día hábil, y las consultas y pedidos, en 2 días hábiles. Son tiempos de primera respuesta. En el plan Flota tus pedidos van primero en la cola.',
   },
 ];
