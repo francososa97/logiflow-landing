@@ -1,35 +1,5 @@
 ---
-// Los 3 pasos describen el flujo real del producto (carga masiva por Excel hasta 500 paquetes,
-// optimización OSRM, chofer desde el navegador, link público). Ver plan comercial §2 y §6.
-const steps = [
-  {
-    title: 'Cargás los envíos',
-    body: 'Subís tu planilla de Excel (hasta 500 paquetes por carga) o los cargás uno a uno. Es el mismo Excel que ya usás.',
-  },
-  {
-    title: 'Armás la ruta y se la asignás al chofer',
-    body: 'Un click calcula el recorrido más corto. El chofer recibe la hoja de ruta en el navegador del celular, sin instalar nada.',
-  },
-  {
-    title: 'Entrega confirmada, cliente informado',
-    body: 'El chofer confirma con firma y foto. Tu cliente sigue el pedido por un link y vos ves todo el día en el panel.',
-  },
-];
+import { whatsappHref, emailHref } from '../lib/cta';
 ---
 
-<section id="como-funciona" class="bg-ink py-20 sm:py-28">
-  <div class="mx-auto max-w-6xl px-5 sm:px-8">
-    <h2 class="max-w-xl font-display text-3xl font-semibold tracking-tight text-ink-text sm:text-4xl">
-      Cómo funciona, en tres pasos.
-    </h2>
-    <ol class="mt-12 grid gap-6 sm:grid-cols-3">
-      {steps.map((s, i) => (
-        <li class="rounded-2xl p-6" style="background: var(--ink-raised); border: 1.5px solid var(--ink-line);">
-          <span class="flex h-8 w-8 items-center justify-center rounded-full bg-signal font-mono text-sm font-semibold text-ink" aria-hidden="true">{i + 1}</span>
-          <h3 class="mt-4 font-display text-lg font-semibold text-ink-text">{s.title}</h3>
-          <p class="mt-2 text-[15px] leading-relaxed text-ink-muted">{s.body}</p>
-        </li>
-      ))}
-    </ol>
-  </div>
-</section>
+<section id="como-funciona" style="background: var(--lf-ink); color: var(--lf-on-ink); padding: 104px 24px 104px"><div style="max-width: 1200px; margin: 0 auto"><h2 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -0.025em; color: var(--lf-on-ink); max-width: 680px; text-wrap: balance">De la planilla a la liquidación, en cuatro pasos.</h2><ol style="list-style: none; margin: 56px 0 0; padding: 0; overflow: clip; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 40px 28px"><li style="min-width: 0"><div style="display: flex; align-items: center"><span style="width: 40px; height: 40px; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--lf-green); background: var(--lf-ink); color: var(--lf-on-ink); display: grid; place-items: center; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; font-size: 17px; flex: none">1</span><span style="flex: 1; height: 2px; background: var(--lf-green); margin-right: -28px"></span></div><h3 style="margin: 24px 0 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em; color: var(--lf-on-ink)">Cargás los envíos</h3><p style="margin: 10px 0 0; font-size: 16px; color: var(--lf-on-ink-muted); text-wrap: pretty">Subís tu planilla de Excel, hasta 500 paquetes por carga, o los cargás uno a uno. Es el mismo Excel que ya usás.</p></li><li style="min-width: 0"><div style="display: flex; align-items: center"><span style="width: 40px; height: 40px; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--lf-green); background: var(--lf-ink); color: var(--lf-on-ink); display: grid; place-items: center; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; font-size: 17px; flex: none">2</span><span style="flex: 1; height: 2px; background: var(--lf-green); margin-right: -28px"></span></div><h3 style="margin: 24px 0 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em; color: var(--lf-on-ink)">Armás la ruta</h3><p style="margin: 10px 0 0; font-size: 16px; color: var(--lf-on-ink-muted); text-wrap: pretty">Un click calcula el recorrido más corto con nuestro propio motor de rutas: uso ilimitado, sin costo por consulta.</p></li><li style="min-width: 0"><div style="display: flex; align-items: center"><span style="width: 40px; height: 40px; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--lf-green); background: var(--lf-ink); color: var(--lf-on-ink); display: grid; place-items: center; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; font-size: 17px; flex: none">3</span><span style="flex: 1; height: 2px; background: var(--lf-green); margin-right: -28px"></span></div><h3 style="margin: 24px 0 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em; color: var(--lf-on-ink)">El chofer entrega</h3><p style="margin: 10px 0 0; font-size: 16px; color: var(--lf-on-ink-muted); text-wrap: pretty">Recibe la hoja de ruta en el navegador del celular y confirma cada entrega con firma y foto. No instala nada.</p></li><li style="min-width: 0"><div style="display: flex; align-items: center"><span style="width: 40px; height: 40px; box-sizing: border-box; border-radius: 50%; border: 2px solid var(--lf-green); background: var(--lf-green); color: var(--lf-ink); display: grid; place-items: center; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; font-size: 17px; flex: none">4</span><span style="flex: 1; height: 2px; background: transparent; margin-right: -28px"></span></div><h3 style="margin: 24px 0 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em; color: var(--lf-on-ink)">Liquidás</h3><p style="margin: 10px 0 0; font-size: 16px; color: var(--lf-on-ink-muted); text-wrap: pretty">Las liquidaciones salen por cliente y por período, a partir de las entregas confirmadas.</p></li></ol></div></section>
