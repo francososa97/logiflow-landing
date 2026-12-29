@@ -1,26 +1,5 @@
 ---
-import CtaButtons from './CtaButtons.astro';
+import { whatsappHref, emailHref } from '../lib/cta';
 ---
 
-<section class="relative overflow-hidden bg-ink py-20 sm:py-28">
-  <div class="pointer-events-none absolute inset-0 opacity-[0.07]" aria-hidden="true">
-    <svg width="100%" height="100%" preserveAspectRatio="none">
-      <pattern id="grid-2" width="56" height="56" patternUnits="userSpaceOnUse">
-        <path d="M 56 0 L 0 0 0 56" fill="none" stroke="white" stroke-width="1"></path>
-      </pattern>
-      <rect width="100%" height="100%" fill="url(#grid-2)"></rect>
-    </svg>
-  </div>
-
-  <div class="relative mx-auto max-w-3xl px-5 text-center sm:px-8">
-    <h2 class="font-display text-3xl font-semibold tracking-tight text-ink-text sm:text-4xl">
-      Tu flota ya podría estar operando así.
-    </h2>
-    <p class="mx-auto mt-4 max-w-lg text-[15px] leading-relaxed text-ink-muted">
-      Agendá una demo de 20 minutos y te mostramos LogiFlow funcionando con tus propias rutas.
-    </p>
-    <div class="mt-8 flex justify-center">
-      <CtaButtons variant="onink" />
-    </div>
-  </div>
-</section>
+<section style="background: var(--lf-ink); color: var(--lf-on-ink); padding: 88px 24px 88px"><div style="max-width: 1200px; margin: 0 auto"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 32px"><div style="flex: 1 1 480px"><h2 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -0.025em; color: var(--lf-on-ink); max-width: 560px; text-wrap: balance">Tu flota ya podría estar operando así.</h2><p style="margin: 16px 0 0; font-size: 18px; color: var(--lf-on-ink-muted); max-width: 520px">Agendá una demo de 20 minutos y te mostramos LogiFlow funcionando con tus propias rutas.</p></div><div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="b-primary" href={whatsappHref} target="_blank" rel="noopener noreferrer" style="background: var(--lf-green); color: var(--lf-ink); border: 1px solid var(--lf-green); height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 10px; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 17px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; white-space: nowrap; cursor: pointer; ">Agendar demo por WhatsApp</a><a class="b-ink" href={emailHref} style="background: transparent; color: var(--lf-on-ink); border: 1px solid #4A5668; height: 52px; box-sizing: border-box; padding: 0 24px; border-radius: 10px; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 17px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; white-space: nowrap; cursor: pointer; ">Escribir por email</a></div></div></div></section>

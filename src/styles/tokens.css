@@ -1,0 +1,35 @@
+/* LogiFlow: tokens. Única fuente de color, tipografía, radios y sombras. */
+:root {
+  /* base */
+  --lf-ink: #10151D;        --lf-ink-2: #171E29;      --lf-ink-line: #2A3442;
+  --lf-ink-active: #26313F; --lf-on-ink: #EAEFE9;     --lf-on-ink-muted: #A3B0AB;
+  --lf-paper: #EEF0E9;      --lf-paper-2: #E3E7DB;    --lf-surface: #FAFBF7;
+  --lf-line: #DDE2D5;       --lf-line-strong: #C9D0BE; --lf-control-line: #C3CBB9;
+  --lf-text: #16201A;       --lf-muted: #55635B;
+
+  /* marca */
+  --lf-green: #0FB88C;      /* acción primaria, SIEMPRE con texto --lf-ink */
+  --lf-green-hover: #2CCBA1;
+  --lf-green-deep: #07705A; /* links y texto verde sobre fondo claro */
+  --lf-mint: #4EDBB5;       /* acento sobre fondo oscuro */
+  --lf-amber: #E8A33D;
+
+  /* estados: texto / fondo / relleno de gráfico */
+  --lf-entregado: #07604D;  --lf-entregado-bg: #D5EFE4;  --lf-entregado-fill: #0C8F6E;
+  --lf-camino: #1F4E8C;     --lf-camino-bg: #DCE7F5;     --lf-camino-fill: #2F66AD;
+  --lf-pendiente: #4C574F;  --lf-pendiente-bg: #E3E7DC;  --lf-pendiente-fill: #A9B39F;
+  --lf-fallido: #98310F;    --lf-fallido-bg: #F8DFD3;    --lf-fallido-fill: #C4471C;
+  --lf-alerta: #6E4600;     --lf-alerta-bg: #FBE7C4;
+  --lf-aviso-bg: #FDF3DF;   --lf-aviso-line: #EFD6A8;
+  --lf-row-selected: #E2F3EA; --lf-row-checked: #F3F6EE;
+
+  /* tipografía */
+  --lf-font-display: 'Space Grotesk', system-ui, sans-serif;
+  --lf-font-body: 'Manrope', system-ui, sans-serif;
+  --lf-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* radios y medidas */
+  --lf-r-chip: 6px; --lf-r-nav: 8px; --lf-r-control: 10px; --lf-r-card: 12px; --lf-r-plan: 16px;
+  --lf-control-h: 44px; --lf-control-h-lg: 52px;
+  --lf-sidebar-w: 232px; --lf-landing-w: 1200px;
+}

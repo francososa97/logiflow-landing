@@ -4,10 +4,8 @@ import Nav from '../components/Nav.astro';
 import Hero from '../components/Hero.astro';
 import Problem from '../components/Problem.astro';
 import HowItWorks from '../components/HowItWorks.astro';
+import DosLinks from '../components/DosLinks.astro';
 import ForWhom from '../components/ForWhom.astro';
-import Features from '../components/Features.astro';
-import ProductScreens from '../components/ProductScreens.astro';
-import VideoPlaceholder from '../components/VideoPlaceholder.astro';
 import Pricing from '../components/Pricing.astro';
 import Faq from '../components/Faq.astro';
 import FinalCta from '../components/FinalCta.astro';
@@ -74,34 +72,29 @@ const schema = [
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
-    />
+    <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   </head>
   <body>
-    <Nav />
-    <main id="contenido">
-      <Hero />
-      <Problem />
-      <HowItWorks />
-      <ForWhom />
-      <Features />
-      <ProductScreens />
-      <VideoPlaceholder />
-      <!--
-        TODO(Franco): prueba social. Hoy no hay casos ni testimonios reales publicados, así que no se muestra ninguno.
-        Cuando el primer piloto acepte, agregar una sección con: nombre de la empresa, cita textual aprobada por ellos,
-        y un resultado medido (ej. horas de armado de rutas antes/después). Logo solo con su permiso.
-      -->
-      <Pricing />
-      <Faq />
-      <FinalCta />
-    </main>
-    <Footer />
+    <div id="top">
+      <Nav />
+      <main id="contenido">
+        <Hero />
+        <Problem />
+        <HowItWorks />
+        <DosLinks />
+        <ForWhom />
+        <!--
+          TODO(Franco): prueba social. Hoy no hay casos ni testimonios reales publicados, así que no se muestra ninguno.
+          Cuando el primer piloto acepte, agregar una sección con: nombre de la empresa, cita textual aprobada por ellos,
+          y un resultado medido (ej. horas de armado de rutas antes/después). Logo solo con su permiso.
+        -->
+        <Pricing />
+        <Faq />
+        <FinalCta />
+      </main>
+      <Footer />
+    </div>
   </body>
 </html>
